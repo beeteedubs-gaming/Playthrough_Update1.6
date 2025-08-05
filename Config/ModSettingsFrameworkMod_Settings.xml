@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings>
+		<modSettingsPerModId>
+			<keys>
+				<li>vanillaexpanded.vtexe</li>
+			</keys>
+			<values>
+				<li>
+					<packageID>vanillaexpanded.vtexe</packageID>
+					<patchOperationStates>
+						<keys>
+							<li>VTE_ShuttleTextures</li>
+							<li>VTE_SteelTextures</li>
+							<li>VTE_MealTextures</li>
+						</keys>
+						<values>
+							<li>True</li>
+							<li>False</li>
+							<li>True</li>
+						</values>
+					</patchOperationStates>
+					<patchOperationValues>
+						<keys />
+						<values />
+					</patchOperationValues>
+					<workers>
+						<keys>
+							<li>VanillaTexturesExpanded.VanillaTexturesExpandedSettings</li>
+						</keys>
+						<values>
+							<li Class="VanillaTexturesExpanded.VanillaTexturesExpandedSettings" />
+						</values>
+					</workers>
+				</li>
+			</values>
+		</modSettingsPerModId>
+	</ModSettings>
+</SettingsBlock>

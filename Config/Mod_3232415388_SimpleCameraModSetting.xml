@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="SimpleCameraSetting.ModSetting">
+		<sizeRange>5~100</sizeRange>
+		<zoomSpeed>4.00104189</zoomSpeed>
+		<followCameraKey>
+			<label>Follow Camera Key</label>
+			<key>BackQuote</key>
+		</followCameraKey>
+	</ModSettings>
+</SettingsBlock>

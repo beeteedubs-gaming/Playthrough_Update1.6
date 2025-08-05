@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="JobInBar.Settings">
+		<jobLabelColor>RGBA(0.700, 0.700, 0.700, 0.600)</jobLabelColor>
+		<labelAlpha>0.600000024</labelAlpha>
+		<currentJobLabelColor>RGBA(1.000, 0.800, 0.400, 0.600)</currentJobLabelColor>
+		<DrawLabelOnlyOnHover>True</DrawLabelOnlyOnHover>
+		<RoleColorOnlyIfAbilityAvailable>True</RoleColorOnlyIfAbilityAvailable>
+	</ModSettings>
+</SettingsBlock>
